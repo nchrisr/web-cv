@@ -8,8 +8,7 @@ const badgeVariants = cva(
   {
     variants: {
       variant: {
-        default:
-          "border-transparent bg-primary/80 text-primary-foreground",
+        default: "border-transparent bg-primary/80 text-primary-foreground",
         secondary:
           "border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/60",
         destructive:
@@ -28,10 +27,9 @@ const badgeVariants = cva(
 
 export interface BadgeProps
   extends React.HTMLAttributes<HTMLDivElement>,
-    VariantProps<typeof badgeVariants> {
-}
+    VariantProps<typeof badgeVariants> {}
 
-function Badge({className, variant, ...props }: BadgeProps) {
+function Badge({ className, variant, ...props }: BadgeProps) {
   return (
     <div className="inline-flex">
       <div className={cn(badgeVariants({ variant }), className)} {...props} />

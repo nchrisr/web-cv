@@ -2,10 +2,10 @@
 module.exports = {
   darkMode: ["class"],
   content: [
-    './pages/**/*.{ts,tsx}',
-    './components/**/*.{ts,tsx}',
-    './app/**/*.{ts,tsx}',
-    './src/**/*.{ts,tsx}',
+    "./pages/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+    "./app/**/*.{ts,tsx}",
+    "./src/**/*.{ts,tsx}",
   ],
   prefix: "",
   theme: {
@@ -17,7 +17,20 @@ module.exports = {
       },
     },
     extend: {
+      fontFamily: {
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
+        // headings: a heavy weight of the mono font
+        display: ["var(--font-mono)", "ui-monospace", "monospace"],
+      },
       colors: {
+        paper: {
+          DEFAULT: "rgb(var(--paper) / <alpha-value>)",
+          deep: "rgb(var(--paper-deep) / <alpha-value>)",
+        },
+        raised: "rgb(var(--raised) / <alpha-value>)",
+        ink: "rgb(var(--ink) / <alpha-value>)",
+        tint: "rgb(var(--tint) / <alpha-value>)",
+        glow: "rgb(var(--glow) / <alpha-value>)",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -74,4 +87,4 @@ module.exports = {
     },
   },
   plugins: [require("tailwindcss-animate")],
-}
+};

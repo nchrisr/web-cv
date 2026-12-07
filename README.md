@@ -11,6 +11,12 @@ Built with Next.js and shadcn/ui.
 - Auto generated Layout
 - Responsive for different devices
 
+# Layout
+
+The home page is a hub: the name, an arc of words flowing past, and a way into each page. About, Projects, Open source, Experience, Skills, Posts and Contact each get their own focused page, and Resume shows the whole CV in the style of a Word resume, ready to save as a PDF. It opens in dark mode on a charcoal palette; light mode and a deep blue palette are a click away, and the choice is remembered in the browser.
+
+Everything comes from [resume-data.tsx](./src/data/resume-data.tsx); the pages read it through [content.ts](./src/components/site/content.ts).
+
 # Running locally
 To run locally
 

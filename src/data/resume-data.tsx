@@ -3,13 +3,12 @@ import {
   Agronomix,
   CrabShare,
   Librestream,
-  GenovixMobile,
   MobilityHouse,
   OnTheStep,
   TradeShare,
   UofM,
   Udacity,
-  ValuePartners
+  ValuePartners,
 } from "@/images/logos";
 
 import { GitHubIcon, LinkedInIcon } from "@/components/icons";
@@ -17,7 +16,7 @@ import { GitHubIcon, LinkedInIcon } from "@/components/icons";
 const SkillLevel = {
   High: 1,
   Mid: 2,
-  Low: 3
+  Low: 3,
 };
 
 const RESUME_DATA = {
@@ -26,7 +25,7 @@ const RESUME_DATA = {
   location: "Canada",
   locationLink: "https://www.google.com/maps/place/Canada",
   about:
-    "Backend-leaning computer scientist interested in forward deployed engineering, AI-integrated systems (RAG, MCP), finance, energy systems, sustainability, and zero-knowledge cryptography.",
+    "Interested in Forward Deployed Engineering, outcome-focused AI usage, financial markets, energy systems, sustainability and zero-knowledge cryptography.",
   headerBadges: [
     "Python",
     "Rust",
@@ -37,7 +36,7 @@ const RESUME_DATA = {
     "Zero-knowledge cryptography",
   ],
   summary:
-    "I have over 6 years of experience building and shipping products across cloud, mobile, and web stacks in team and self-directed environments. I am especially interested in forward deployment roles where I can pair my engineering skills with more customer-facing work, working closely with users to solve real problems in the field. I am also interested in building AI-integrated systems, including retrieval-augmented generation (RAG) and Model Context Protocol (MCP) tooling. Alongside engineering, I actively study equity markets and options, writing and sharing my thoughts on individual names and opportunities. I also have a strong interest in zero-knowledge proofs and privacy-preserving protocols, and I am working to deepen that knowledge through projects and structured study.",
+    "I have over 7 years of experience building and shipping products across cloud, mobile, and web stacks in team and self-directed environments. I am especially interested in forward deployment roles where I can pair my engineering skills with more customer-facing work, working closely with users to solve real problems in the field. I am also interested in building AI-integrated systems, including retrieval-augmented generation (RAG) and Model Context Protocol (MCP) tooling. Alongside engineering, I actively study equity markets and options, writing and sharing my thoughts on individual names and opportunities. I also have a strong interest in zero-knowledge proofs and privacy-preserving protocols, and I am working to deepen that knowledge through projects and structured study.",
   coreStack: [
     "Python",
     "Rust",
@@ -47,6 +46,8 @@ const RESUME_DATA = {
     "Next.js",
     "AWS",
     "Docker",
+    "Claude Code",
+    "Cursor",
   ],
   finance: {
     title: "Finance & markets",
@@ -63,7 +64,7 @@ const RESUME_DATA = {
       {
         title: "Published investment theses",
         description:
-          "Equity research with potential for asymetric long term returns on TradeShare.",
+          "Equity research with potential for asymmetric long term returns on TradeShare.",
         type: "Equities" as const,
         url: "https://nchrisr.tradeshare.app/theses",
         status: "published" as const,
@@ -71,7 +72,7 @@ const RESUME_DATA = {
       {
         title: "Published Option Play ideas",
         description:
-          "Options plays with potential for asymetric medium to long term returns on TradeShare.",
+          "Options plays with potential for asymmetric medium to long term returns on TradeShare.",
         type: "Options" as const,
         url: "https://nchrisr.tradeshare.app/plays",
         status: "published" as const,
@@ -84,11 +85,6 @@ const RESUME_DATA = {
     title: "Zero-knowledge & cryptography",
     summary:
       "I am very interested in ZK proofs, circuits, and the protocols that use them for privacy and verifiable computation, from SNARK-based systems to application-layer designs. I would like to work on real-world ZK applications in the future.",
-    bootcamp: {
-      label: "Upcoming",
-      name: "RareSkills ZK Bootcamp",
-      url: "https://www.rareskills.io/zk-bootcamp",
-    },
     topics: [
       "ZK proofs & circuits",
       "ZK-SNARKs / STARKs",
@@ -121,9 +117,10 @@ const RESUME_DATA = {
       link: "https://www.umanitoba.ca/",
       logo: UofM,
       school: "University of Manitoba",
-      degree: "Bachelor's Degree in Computer Science with a minor in Business Management",
+      degree:
+        "B.Sc. in Computer Science (Software Engineering), Business Management Minor",
       start: "2015",
-      end: "Completed",
+      end: "Graduated",
     },
     {
       link: "https://www.udacity.com/course/blockchain-developer-nanodegree--nd1309",
@@ -132,63 +129,64 @@ const RESUME_DATA = {
       degree: "Blockchain Developer Nanodegree",
       start: "2021",
       end: "Completed",
-    }
+    },
   ],
   work: [
     {
-      company: "The Mobility House (North America)",
+      company: "The Mobility House",
       link: "https://www.mobilityhouse.com/",
       badges: ["Full-time"],
-      title:
-        "Backend Software Engineer, Implementation & Solutions (Local Controller Specialist)",
+      location: "Montreal, QC",
+      title: "Backend Solutions Engineer",
       logo: MobilityHouse,
       start: "September 2024",
-      end: "October 2026",
+      end: "September 2026",
       highlights: [
-        "Partner with stakeholders to troubleshoot charger deployments, guide setup, and support integration as an implementation-focused engineer.",
-        "Develop and optimize core OCPP 1.6/2.x modules for charger integrations.",
-        "Build and maintain Docker-containerized Rust and Python services for reliable EV charging and load management.",
-        "Improve charger integration stability across multiple hardware vendors using ELK-based root cause analysis.",
-        "Collaborate on V2G pilot features: bidirectional power flow, monitoring, grid export controls, and local controller decision logic.",
+        "Set up EV charging sites for customers from configuration through testing and go-live, working with customer IT teams, charger vendors, and operators.",
+        "Adapted each site to its peculiarities, from vendor firmware quirks and proxy networks to the grid differences between European and North American sites.",
+        "Turned one-off site setups into reusable playbooks and a configuration setup, scripting per-site settings in Python, so delivery teams could launch sites alone.",
+        "Built an AI troubleshooting tool with the Claude API, Python, and the Confluence API (RAG), adopted by operations, support, and engineering.",
+        "Rolled it out from two ops pilots to all of ops and engineering and presented it company-wide.",
+        "Secured it with Entra ID sign-in and returned log queries for cases that needed escalation.",
+        "Built Claude Code and Cursor harnesses for the services I owned, with skills and verification steps, so agent-written code met the team's quality bar.",
       ],
     },
     {
-      company: "LibreStream Technologies",
+      company: "LibreStream Technologies Inc.",
       link: "https://librestream.com/",
       badges: ["Remote", "Full-time"],
+      location: "Remote",
       title: "Software Developer",
       logo: Librestream,
-      start: "October 2022",
+      start: "November 2022",
       end: "January 2024",
       highlights: [
-        "Collaborated with multiple agile teams to plan, develop, and launch Onsight NOW, a SaaS product for field service workers.",
-        "Developed and maintained scalable backend infrastructure to support AI assistant features.",
-        "Increased leads for sales teams by building user-friendly, responsive interfaces for remote collaboration and AI assistant interactions using React, HTML, CSS, and JavaScript.",
-        "Fixed stale interface issues and reduced web-app errors by implementing cache-busting with Webpack config and content hashes.",
-        "Implemented web and mobile calling features and bug fixes from customer feedback using cloud-based WebRTC (Microsoft Azure), .NET, C#, and JavaScript.",
+        "Helped build Onsight NOW, a SaaS app that connects field technicians with remote experts, working with several agile teams from zero to production.",
+        "Implemented OAuth authentication and SSO with the team, using JWT to secure API access.",
+        "Built TypeScript and Node.js services with the team that called external APIs, handling rate limiting and pagination, and tested them with Postman.",
       ],
     },
     {
       company: "Agronomix Software Inc.",
       link: "https://www.agronomix.com/",
       badges: ["Hybrid", "Full-time"],
-      title: "Software Developer/Mobile and Cloud Implementation Consultant",
+      location: "Winnipeg, MB",
+      title: "Software Developer/Implementation Consultant",
       logo: Agronomix,
       start: "September 2019",
-      end: "December 2022",
+      end: "November 2022",
       highlights: [
-        "Took Genovix Mobile from beta to production on Android, iOS, and UWP using C# and Xamarin.",
-        "Improved data selection time on Genovix Mobile by 30% by restructuring the AWS backend.",
-        "Improved data handling and loading efficiency by up to 50% through algorithmic and architectural changes.",
-        "Set up continuous deployment and integration for Genovix Mobile using Azure DevOps pipelines, reducing release time from days to a few hours.",
-        "Proposed and implemented new features on Genovix Mobile.",
-        "Provided support for existing customers and helped with setup and implementation for new customers.",
+        "Built Genovix Mobile, a customer data app, and took it to production on Android, iOS, and Windows.",
+        "Guided new customers through setup and implementation, using what I knew from building the app, and gave product demos to prospects.",
+        "Supported existing customers in production and moved the product's API from SOAP to REST.",
+        "Set up Azure DevOps CI/CD pipelines for Genovix Mobile, cutting release time from days to hours.",
       ],
     },
     {
       company: "Centre for Earth Observation Science ",
       link: "https://umanitoba.ca/earth-observation-science/",
       badges: [],
+      location: "",
       title: "Data Analyst",
       logo: UofM,
       start: "May 2018",
@@ -201,6 +199,7 @@ const RESUME_DATA = {
       company: "Value Partners Investments",
       link: "https://www.valuepartnersinvestments.ca/",
       badges: [],
+      location: "",
       title: "Junior Developer",
       logo: ValuePartners,
       start: "May 2017",
@@ -215,6 +214,7 @@ const RESUME_DATA = {
       company: "OnTheStep",
       link: "https://www.onthestep.ca/",
       badges: [],
+      location: "",
       title: "Software Developer, Founding Team",
       logo: OnTheStep,
       start: "June 2019",
@@ -226,27 +226,28 @@ const RESUME_DATA = {
     },
   ],
   skills: [
-    {name: "Python", level: SkillLevel.High},
-    {name: "Rust", level: SkillLevel.High},
-    {name: "Typescript/Javascript", level: SkillLevel.High},
-    {name: "HTML", level: SkillLevel.High},
-    {name: "CSS", level: SkillLevel.High},
-    {name: "SQL", level: SkillLevel.High},
-    {name: "Next.js", level: SkillLevel.High},
-    {name: "React", level: SkillLevel.High},
-    {name: "Node.js", level: SkillLevel.High},
-    {name: "C#", level: SkillLevel.High},
-    {name: ".NET", level: SkillLevel.High},
-    {name: "Git", level: SkillLevel.High},
-    {name: "AWS", level: SkillLevel.High},
-    {name: "Docker", level: SkillLevel.High},
-    {name: "Data Structures and Algorithms", level: SkillLevel.High},
-    {name: "Object-orientation", level: SkillLevel.High},
-    {name: "Zero Knowledge Proofs", level: SkillLevel.Mid},
-    {name: "Circom", level: SkillLevel.Mid},
-    {name: "Blockchain", level: SkillLevel.Mid},
-    {name: "Microsoft Azure", level: SkillLevel.Mid},
-    {name: "Solidity", level: SkillLevel.Mid}
+    { name: "Python", level: SkillLevel.High },
+    { name: "Rust", level: SkillLevel.High },
+    { name: "Typescript/Javascript", level: SkillLevel.High },
+    { name: "HTML", level: SkillLevel.High },
+    { name: "CSS", level: SkillLevel.High },
+    { name: "SQL", level: SkillLevel.High },
+    { name: "Next.js", level: SkillLevel.High },
+    { name: "React", level: SkillLevel.High },
+    { name: "Node.js", level: SkillLevel.High },
+    { name: "C#", level: SkillLevel.High },
+    { name: ".NET", level: SkillLevel.High },
+    { name: "Git", level: SkillLevel.High },
+    { name: "AWS", level: SkillLevel.High },
+    { name: "Docker", level: SkillLevel.High },
+    { name: "OCPP", level: SkillLevel.High },
+    { name: "Data Structures and Algorithms", level: SkillLevel.High },
+    { name: "Object-orientation", level: SkillLevel.High },
+    { name: "Zero Knowledge Proofs", level: SkillLevel.Mid },
+    { name: "Circom", level: SkillLevel.Mid },
+    { name: "Blockchain", level: SkillLevel.Mid },
+    { name: "Microsoft Azure", level: SkillLevel.Mid },
+    { name: "Solidity", level: SkillLevel.Mid },
   ],
   aiCoding: {
     title: "AI-assisted coding",
@@ -258,13 +259,34 @@ const RESUME_DATA = {
       { name: "Cursor", kind: "editor" as const },
     ],
   },
+  // Skill groups for the resume, as on the Word version.
+  resumeSkills: [
+    {
+      label: "Implementation and identity",
+      skills: ["SSO", "OAuth", "JWT", "Entra ID", "REST APIs", "Postman"],
+    },
+    {
+      label: "Scripting",
+      skills: ["Python", "JavaScript", "TypeScript", "Node.js"],
+    },
+    {
+      label: "AI tools",
+      skills: ["Claude Code", "Cursor", "Codex", "Claude API"],
+    },
+    {
+      // techniques, not tools: how I connect models to a company's knowledge and systems
+      label: "AI integration",
+      skills: ["RAG", "MCP"],
+    },
+    { label: "Docs and troubleshooting", skills: ["Confluence", "Kibana"] },
+  ],
   tinkering: [] as { name: string; level: number }[],
   projects: [
     {
       title: "TradeShare",
       techStack: ["TypeScript", "Next.js", "React", "Node.js"],
       description:
-        "A multi-tenant web application I built to share investment theses, options plays, and market ideas. Paid users can query thesis details by prompting.",
+        "Started as a tool for my own investing and grew into a product that paying users rely on. They share investment theses and options plays, build their own ETF-style baskets, and query any thesis by prompting.",
       logo: TradeShare,
       link: {
         label: "TradeShare",
@@ -275,7 +297,7 @@ const RESUME_DATA = {
       title: "CrabShare",
       techStack: ["Rust", "axum", "tokio", "WebRTC", "JavaScript"],
       description:
-        "A privacy-first file and text sharing tool for devices on the same network. Peers find each other by subnet and transfer directly over encrypted WebRTC; the server never sees what is shared.",
+        "A privacy-first file and text sharing tool for devices on the same network. Peers find each other by subnet and transfer directly over encrypted WebRTC, so the server never sees what is shared.",
       openSource: true,
       logo: CrabShare,
       link: {
@@ -285,9 +307,16 @@ const RESUME_DATA = {
     },
     {
       title: "Coding agents harness",
-      techStack: ["Python", "TypeScript", "Shell", "Claude Code", "Codex", "Gemini CLI"],
+      techStack: [
+        "Python",
+        "TypeScript",
+        "Shell",
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+      ],
       description:
-        "A portable, repo-agnostic harness for coding agents: risk-tiered reviews, built-in dependency security checks and an upgrade loop that feeds lessons from every project back in.",
+        "Open-sourced the opinionated harness I use to build software and products, with reusable templates that coding agents set up in any project. Added review steps and an approval lock on harness files, so the owner checks every agent-made change before it is committed.",
       openSource: true,
       logo: AgentsHarness,
       link: {
@@ -304,34 +333,14 @@ const RESUME_DATA = {
         "Microsoft Azure",
         "HTML",
         "CSS",
-        "WebRTC"
+        "WebRTC",
       ],
-      description: "A Saas platform for field service workers. I worked on this during my time at LibreStream Technologies",
+      description:
+        "A SaaS platform for field service workers. I worked on this during my time at LibreStream Technologies.",
       logo: Librestream,
       link: {
         label: "Onsight NOW",
         href: "https://librestream.com/onsight-now/",
-      },
-    },
-    {
-      title: "Genovix Mobile",
-      techStack: [
-        "C#",
-        "Xamarin",
-        ".NET",
-        "SQLite",
-        "SQL",
-        "AWS Lambda",
-        "AWS S3",
-        "Android",
-        "iOS"
-      ],
-      description:
-        "A cross-platform mobile application to support collection, and analysis of plant breeding data.",
-      logo: GenovixMobile,
-      link: {
-        label: "Genovix",
-        href: "https://apps.apple.com/ca/app/genovix-mobile/id1517751271",
       },
     },
   ],
@@ -424,7 +433,7 @@ const RESUME_DATA = {
         },
       ],
     },
-  ]
-}
+  ],
+};
 
-export {RESUME_DATA, SkillLevel};
+export { RESUME_DATA, SkillLevel };

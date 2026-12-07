@@ -21,5 +21,5 @@ export {
   TradeShare,
   UofM,
   Udacity,
-  ValuePartners
+  ValuePartners,
 };

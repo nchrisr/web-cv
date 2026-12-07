@@ -60,7 +60,7 @@ const CardContent = React.forwardRef<
   <div
     ref={ref}
     className={cn(
-      "p-6 pt-0 text-pretty text-sm text-muted-foreground",
+      "text-pretty p-6 pt-0 text-sm text-muted-foreground",
       className,
     )}
     {...props}
